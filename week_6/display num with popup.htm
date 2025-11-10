@@ -1,0 +1,20 @@
+<html>
+    <head>
+   <script>
+        function show(){
+            var a = window.prompt("Enter a value");  // store user input
+            var num = parseInt(a); // convert input to number
+            document.write(num +"<br>"); 
+            var reversed = 0;
+            while (num > 0) {
+                let digit = num % 10;
+                reversed = reversed * 10 + digit;
+                num = Math.floor(num / 10);
+            }
+            document.write(reversed);
+        }
+    </script>
+    </head>
+    <body onload="show();">
+    </body>
+</html>

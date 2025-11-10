@@ -1,0 +1,21 @@
+<html>
+    <body>
+        <script>
+            var person={
+                name:"alice",
+                age:22,
+                city:"new york"
+            };
+        for(var i in person){
+        document.write(i+":"+person[i]+"<br>");
+        }
+        Object.keys(person).forEach(function(i) {
+        document.write(i + ": " + person[i] + "<br>");
+        }
+        );
+        for (var [i, value] of Object.entries(person)) {
+        document.write(i + ": " + value + "<br>");
+        }
+        </script>
+    </body>
+</html>

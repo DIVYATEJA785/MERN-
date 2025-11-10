@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Easy 8 Regex Methods</title>
+</head>
+<body>
+  <h2>Regex Methods in JavaScript</h2>
+  <script>
+    var str = "Hello JavaScript 123 Java, apple,banana,orange";
+
+    document.write("test():" + /Java/.test(str) + "<br>");
+    document.write("exec():" + /apple/.exec(str) + "<br>");
+    document.write("match():" + str.match(/Java/g) + "<br>");
+    // let matches = str.matchAll(/Java/g);
+    // document.write("matchAll(): ");
+    // for (let m of matches) { document.write(m[0] + " "); }
+    // document.write("<br>");
+    document.write("search(): " + str.search(/Script/) + "<br>");
+    document.write("replace(): " + str.replace(/Java/g, "JS") + "<br>");
+    document.write("split():" + str.split(/[, ]+/) + "<br>");
+    document.write("test digits:" + /[0-9]+/.test(str) + "<br>");
+  </script>
+</body>
+</html>

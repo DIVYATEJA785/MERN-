@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic Registration Validation</title>
+    <script>
+        function validateForm() {
+            var name = document.getElementById("name").value;
+            var mobile = document.getElementById("mobile").value;
+            var email = document.getElementById("email").value;
+            // Name validation
+            if (name.length < 6) {
+                alert("Name must be at least 6 characters long.");
+                return false;
+            }
+            if (!isNaN(name.charAt(0))) {
+                alert("Name must start with an alphabet.");
+                return false;
+            }
+            // Mobile validation
+            if (mobile.length != 10) {
+                alert("Mobile must be exactly 10 digits.");
+                return false;
+            }
+            if (isNaN(mobile)) {
+                alert("Mobile must contain digits only.");
+                return false;
+            }
+            // Email validation
+            if (email.indexOf("@") == -1 || email.indexOf(".") == -1) {
+                alert("Email must contain '@' and '.'");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form onsubmit="return validateForm()">
+        Name: <input type="text" id="name"><br><br>
+        Mobile: <input type="text" id="mobile"><br><br>
+        Email: <input type="text" id="email"><br><br>
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

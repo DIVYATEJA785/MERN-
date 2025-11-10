@@ -1,0 +1,55 @@
+<html>
+  <style>
+
+    /*just colour name */
+    .color-name { 
+      color: red; /* Named color */
+    }
+
+    /*values of range 0-9 and a-f */
+    .hex-code { 
+      color: #00ff00; /* Hexadecimal color */
+    }  
+
+
+    /*RGB stands for Red, Green, Blue
+      Each value ranges from 0 to 255:
+      0   = no color
+      255 = full intensity*/
+    .rgb-code { 
+      color: rgb(0, 0, 255); /* RGB format */
+    }
+
+
+    /*RGBA stands for Red, Green, Blue, Alpha
+    red, green, blue: values from 0 to 255
+    alpha: a decimal from 0 (fully transparent) to 1 (fully opaque)*/
+    .rgba-code {
+      color: rgba(255, 0, 0,0.5); /* RGBA with transparency */
+    }
+
+
+     /*HSL stands for Hue, Saturation, Lightness — it's an intuitive way to define colors in CSS.
+     Hue: degree on the color wheel (0–360)
+     0 = red, 120 = green, 240 = blue, etc.
+     Saturation: percentage (0% = gray, 100% = full color)
+     Lightness: percentage (0% = black, 100% = white)*/
+    .hsl-code {
+      color: hsl(120, 100%, 50%); /* HSL format */
+    }
+
+     /* 6. HSLA notation (with transparency) */ 
+    .hsla-color { 
+       background-color: hsla(39, 100%, 50%, 0.7); /* Orange with transparency */
+    }
+
+    
+  </style>
+<body>
+  <p class="color-name">This is a named color (red).</p>
+  <p class="hex-code">This is a hex color (#00ff00).</p>
+  <p class="rgb-code">This is an RGB color (rgb(0, 0, 255)).</p>
+  <p class="rgba-code">This is an RGBA color with transparency.</p>
+  <p class="hsl-code">This is an HSL color.</p>
+</body>
+</html>

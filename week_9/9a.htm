@@ -1,0 +1,22 @@
+<html>
+<script>
+function calculate(){
+    var num=prompt("Enter a number:");
+    var fact=1;
+    for(var i=1;i<=num;i++){
+        fact*=i;
+    }
+    document.write("Factorial of "+num+" is: "+fact+"<br>"); 
+    cal(num);
+}
+    function cal(num){
+    var fib=[0,1];
+    for(var i=2;i<=num;i++){
+        fib[i]=fib[i-1]+fib[i-2];
+    }
+    document.write("Fibonacci series up to "+num+" is: "+fib);
+}
+</script>
+<body onload="calculate();">
+</body>
+</html>

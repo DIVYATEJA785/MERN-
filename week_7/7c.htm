@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Methods in JavaScript</title>
+</head>
+<body>
+  <script>
+    var a = [10, 20, 30, 40, 50];
+
+    // push() → add element at the end
+    a.push(60);
+    document.write("push: " + a + "<br>");
+
+    // pop() → remove last element
+    a.pop();
+    document.write("pop: " + a + "<br>");
+
+    // shift() → remove first element
+    a.shift();
+    document.write("shift: " + a + "<br>");
+
+    // unshift() → add element at beginning
+    a.unshift(5);
+    document.write("unshift: " + a + "<br>");
+
+    // splice() → add/remove at specific index
+    a.splice(2, 1, 25);
+    document.write("splice: " + a + "<br>");
+
+    // sort() → sort array
+    a.sort();
+    document.write("sort: " + a + "<br>");
+
+    // reverse() → reverse array order
+    a.reverse();
+    document.write("reverse: " + a + "<br>");
+
+    // concat() → join two arrays
+    var b = [70, 80];
+    var merged = a.concat(b);
+    document.write("concat: " + merged + "<br>");
+
+    // slice() → copy portion of array
+    var sliced = merged.slice(2, 5);
+    document.write("slice: " + sliced + "<br>");
+
+    // map() → apply function to each element
+    var mapped = a.map(function(x){ return x * 2; });
+    document.write("map: " + mapped + "<br>");
+
+    // filter() → filter elements based on condition
+    var filtered = a.filter(function(x){ return x > 25; });
+    document.write("filter: " + filtered + "<br>");
+
+    // reduce() → reduce to a single value
+    var sum = a.reduce(function(acc, val){ return acc + val; }, 0);
+    document.write("reduce (sum): " + sum + "<br>");
+
+    // find() → find first element matching condition
+    var found = a.find(function(x){ return x > 25; });
+    document.write("find: " + found + "<br>");
+
+    // findIndex() → find index of first element matching condition
+    var foundIndex = a.findIndex(function(x){ return x > 25; });
+    document.write("findIndex: " + foundIndex + "<br>");
+
+    // forEach() → loop through each element
+    document.write("forEach: ");
+    a.forEach(function(val, index){ 
+      document.write("[" + index + ":" + val + "] "); 
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+  <title>Array Methods in JavaScript</title>
+</head>
+<body>
+  <script>
+    var a = [10, 20, 30, 40, 50];
+
+    a.push(60);
+    document.write("push: " + a + "<br>");
+
+    a.pop();
+    document.write("pop: " + a + "<br>");
+
+    a.shift();
+    document.write("shift: " + a + "<br>");
+
+    a.unshift(5);
+    document.write("unshift: " + a + "<br>");
+
+    a.splice(2, 1, 25);
+    document.write("splice: " + a + "<br>");
+
+    a.sort(function(x, y){ return x - y; });
+    document.write("sort: " + a + "<br>");
+
+    a.reverse();
+    document.write("reverse: " + a + "<br>");
+
+    var b = [70, 80];
+    var merged = a.concat(b);
+    document.write("concat: " + merged + "<br>");
+
+    var sliced = merged.slice(2, 5);
+    document.write("slice: " + sliced + "<br>");
+
+    var mapped = a.map(function(x){ return x * 2; });
+    document.write("map: " + mapped + "<br>");
+
+    var filtered = a.filter(function(x){ return x > 25; });
+    document.write("filter: " + filtered + "<br>");
+
+    var sum = a.reduce(function(acc, val){ return acc + val; }, 0);
+    document.write("reduce (sum): " + sum + "<br>");
+
+    var found = a.find(function(x){ return x > 25; });
+    document.write("find: " + found + "<br>");
+
+    var foundIndex = a.findIndex(function(x){ return x > 25; });
+    document.write("findIndex: " + foundIndex + "<br>");
+
+    document.write("forEach: ");
+    a.forEach(function(val, index){ 
+      document.write("[" + index + ":" + val + "] "); 
+    });
+  </script>
+</body>
+</html>

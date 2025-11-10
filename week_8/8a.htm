@@ -1,0 +1,35 @@
+<!-- <html>
+<body>
+<script>
+var a = prompt("Enter first number:");
+var b = prompt("Enter second number:");
+var c = prompt("Enter third number:");
+if(a == b && b == c) {
+    document.write("EQUAL NUMBERS");
+}else if(b > a && b > c) {
+    document.write(b + " LARGEST NUMBER");
+}else if(c > a && c > b) {
+    document.write(c + " LARGEST NUMBER");
+}else {
+    document.write(a + " LARGEST NUMBER");
+}
+</script>
+</body>
+</html>
+ -->
+
+
+<html>
+<body>
+<script>
+var a = prompt("Enter first number:");
+var b = prompt("Enter second number:");
+var c = prompt("Enter third number:");
+var res=(a == b && b == c) ? "EQUAL NUMBERS" 
+        :(a > b && a > c)  ? a + " LARGEST NUMBER" 
+        : (b > c && b > a) ? b + " LARGEST NUMBER" 
+        : c + " LARGEST NUMBER";
+document.write(res);
+</script>
+</body>
+</html>
